@@ -1,0 +1,76 @@
+2026-02-25 08:50:27,337 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-25 08:50:27,337 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 08:50:27,342 - INFO -  * Restarting with stat
+2026-02-25 08:50:28,625 - WARNING -  * Debugger is active!
+2026-02-25 08:50:28,639 - INFO -  * Debugger PIN: 166-400-446
+2026-02-25 08:51:14,856 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-25 08:51:14,857 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 08:51:14,859 - INFO -  * Restarting with stat
+2026-02-25 08:51:16,201 - WARNING -  * Debugger is active!
+2026-02-25 08:51:16,212 - INFO -  * Debugger PIN: 166-400-446
+2026-02-25 08:51:55,834 - INFO - GET /
+2026-02-25 08:51:55,838 - INFO - 127.0.0.1 - - [25/Feb/2026 08:51:55] "GET / HTTP/1.1" 200 -
+2026-02-25 08:51:55,892 - INFO - GET /favicon.ico
+2026-02-25 08:51:55,892 - INFO - 127.0.0.1 - - [25/Feb/2026 08:51:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-25 08:52:09,901 - INFO - POST /upload
+2026-02-25 08:52:10,024 - INFO - 127.0.0.1 - - [25/Feb/2026 08:52:10] "POST /upload HTTP/1.1" 200 -
+2026-02-25 08:52:37,044 - INFO - POST /upload
+2026-02-25 08:52:37,073 - INFO - 127.0.0.1 - - [25/Feb/2026 08:52:37] "POST /upload HTTP/1.1" 200 -
+2026-02-25 08:52:53,924 - INFO - POST /upload
+2026-02-25 08:52:53,939 - INFO - 127.0.0.1 - - [25/Feb/2026 08:52:53] "POST /upload HTTP/1.1" 200 -
+2026-02-25 08:56:04,656 - INFO -  * Detected change in 'E:\\geetaInternship2026\\Smart Image Processing & Storage System\\vision_vault\\app.py', reloading
+2026-02-25 08:56:04,893 - INFO -  * Restarting with stat
+2026-02-25 08:56:06,964 - WARNING -  * Debugger is active!
+2026-02-25 08:56:06,975 - INFO -  * Debugger PIN: 166-400-446
+2026-02-25 08:57:41,697 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-25 08:57:41,697 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 08:57:41,698 - INFO -  * Restarting with stat
+2026-02-25 08:57:43,067 - WARNING -  * Debugger is active!
+2026-02-25 08:57:43,078 - INFO -  * Debugger PIN: 166-400-446
+2026-02-25 08:57:53,811 - INFO - POST /upload
+2026-02-25 08:57:53,862 - INFO - 127.0.0.1 - - [25/Feb/2026 08:57:53] "POST /upload HTTP/1.1" 200 -
+2026-02-25 08:57:53,875 - INFO - GET /static/uploads/download (1).jpeg
+2026-02-25 08:57:53,878 - INFO - GET /static/processed/gray_download (1).jpeg
+2026-02-25 08:57:54,136 - INFO - 127.0.0.1 - - [25/Feb/2026 08:57:54] "GET /static/uploads/download%20(1).jpeg HTTP/1.1" 200 -
+2026-02-25 08:57:54,155 - INFO - 127.0.0.1 - - [25/Feb/2026 08:57:54] "GET /static/processed/gray_download%20(1).jpeg HTTP/1.1" 200 -
+2026-02-25 08:58:15,019 - INFO - POST /upload
+2026-02-25 08:58:15,064 - INFO - 127.0.0.1 - - [25/Feb/2026 08:58:15] "POST /upload HTTP/1.1" 200 -
+2026-02-25 08:58:15,078 - INFO - GET /static/uploads/Hynudi.jpeg
+2026-02-25 08:58:15,080 - INFO - 127.0.0.1 - - [25/Feb/2026 08:58:15] "GET /static/uploads/Hynudi.jpeg HTTP/1.1" 200 -
+2026-02-25 08:58:15,090 - INFO - GET /static/processed/edge_Hynudi.jpeg
+2026-02-25 08:58:15,093 - INFO - 127.0.0.1 - - [25/Feb/2026 08:58:15] "GET /static/processed/edge_Hynudi.jpeg HTTP/1.1" 200 -
+2026-02-25 08:58:18,771 - INFO - GET /static/processed/edge_Hynudi.jpeg
+2026-02-25 08:58:18,773 - INFO - 127.0.0.1 - - [25/Feb/2026 08:58:18] "GET /static/processed/edge_Hynudi.jpeg HTTP/1.1" 200 -
+2026-02-25 11:54:22,890 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-25 11:54:22,891 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 11:54:22,894 - INFO -  * Restarting with stat
+2026-02-25 11:54:24,457 - WARNING -  * Debugger is active!
+2026-02-25 11:54:24,469 - INFO -  * Debugger PIN: 166-400-446
+2026-02-25 11:54:28,657 - INFO - POST /upload
+2026-02-25 11:54:28,763 - INFO - 127.0.0.1 - - [25/Feb/2026 11:54:28] "POST /upload?image&filter HTTP/1.1" 200 -
+2026-02-25 11:54:35,950 - INFO - POST /upload
+2026-02-25 11:54:35,975 - INFO - 127.0.0.1 - - [25/Feb/2026 11:54:35] "POST /upload?image&filter HTTP/1.1" 200 -
+2026-02-25 11:55:04,902 - INFO - GET /upload
+2026-02-25 11:55:04,902 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:04] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2026-02-25 11:55:04,992 - INFO - GET /favicon.ico
+2026-02-25 11:55:04,993 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-25 11:55:14,326 - INFO - GET /
+2026-02-25 11:55:14,329 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:14] "GET / HTTP/1.1" 200 -
+2026-02-25 11:55:26,496 - INFO - POST /upload
+2026-02-25 11:55:26,569 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:26] "POST /upload HTTP/1.1" 200 -
+2026-02-25 11:55:26,581 - INFO - GET /static/uploads/2005693.jpg
+2026-02-25 11:55:26,603 - INFO - GET /static/processed/gray_2005693.jpg
+2026-02-25 11:55:26,774 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:26] "GET /static/uploads/2005693.jpg HTTP/1.1" 200 -
+2026-02-25 11:55:26,840 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:26] "GET /static/processed/gray_2005693.jpg HTTP/1.1" 200 -
+2026-02-25 11:55:36,784 - INFO - POST /upload
+2026-02-25 11:55:36,908 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:36] "POST /upload HTTP/1.1" 200 -
+2026-02-25 11:55:36,922 - INFO - GET /static/processed/edge_2005693.jpg
+2026-02-25 11:55:36,924 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:36] "GET /static/processed/edge_2005693.jpg HTTP/1.1" 200 -
+2026-02-25 11:55:36,940 - INFO - GET /static/uploads/2005693.jpg
+2026-02-25 11:55:36,953 - INFO - 127.0.0.1 - - [25/Feb/2026 11:55:36] "GET /static/uploads/2005693.jpg HTTP/1.1" 200 -
+2026-02-25 12:03:15,938 - INFO -  * Detected change in 'E:\\geetaInternship2026\\Smart Image Processing & Storage System\\vision_vault\\models\\image_model.py', reloading
+2026-02-25 12:03:16,136 - INFO -  * Restarting with stat

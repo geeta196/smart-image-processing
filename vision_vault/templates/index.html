@@ -1,0 +1,74 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Image</title>
+</head>
+<body>
+    <h2>Upload Image</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <select name="filter">
+            <option value="gray">Gray</option>
+            <option value="blur">Blur</option>
+            <option value="edge">Edge</option>
+        </select>
+        <button type="submit">Upload</button>
+    </form>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vision Vault - Upload Image</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white shadow-2xl rounded-2xl p-10 w-full max-w-md">
+
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">
+            Smart Image Processing
+        </h2>
+
+        <form action="/upload" method="post" enctype="multipart/form-data" class="space-y-5">
+
+            <!-- File Upload -->
+            <div>
+                <label class="block text-gray-600 font-medium mb-2">
+                    Choose Image
+                </label>
+                <input type="file" name="image" required
+                    class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            </div>
+
+            <!-- Filter Select -->
+            <div>
+                <label class="block text-gray-600 font-medium mb-2">
+                    Select Filter
+                </label>
+                <select name="filter"
+                    class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <option value="gray">Gray Scale</option>
+                    <option value="blur">Blur</option>
+                    <option value="edge">Edge Detection</option>
+                </select>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit"
+                class="w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition duration-300">
+                Upload & Process
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
